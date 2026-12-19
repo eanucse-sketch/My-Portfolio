@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Education, Certifications, Special Skills, and Work Experience.">
+  <meta name="keywords" content="Portfolio, Resume, Certification, Education, Experience">
+  <title>Portfolio | Personal Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">MyPortfolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="portfolio.html">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Title -->
+  <header class="bg-primary text-white text-center py-4">
+    <div class="container">
+      <h1>My Portfolio</h1>
+    </div>
+  </header>
+
+  <div class="container py-5">
+    <div class="row g-4">
+      <!-- Personal Information -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4>Personal Information</h4>
+          <ul class="list-unstyled mb-0">
+            <li><strong>Name:</strong> Mst. Mehejabin Fariha Anu</li>
+            <li><strong>Department:</strong> Computer Science &amp; Technology</li>
+            <li><strong>Location:</strong> Rajshahi, Bangladesh</li>
+            <li><strong>Email:</strong> eanu.cse@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+
+      <!--  Education Information -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4>Education Information</h4>
+          <p class="mb-1"><strong>Diploma in Engineering (CST)</strong></p>
+          <p class="text-muted small">Rajshahi Govt. Mohila Polytechnic Institute (Session: 2022-23)</p>
+          <p class="mb-1"><strong>Secondary School Certificate (SSC)</strong></p>
+          <p class="text-muted small mb-0">Gobindagonj Govt. High School (Science)</p>
+        </div>
+      </div>
+
+      <!-- Special Skill Section -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4>Special Skills</h4>
+          <div class="d-flex flex-wrap gap-2">
+              <span class="badge bg-primary">HTML</span>
+              <span class="badge bg-primary">CSS</span>
+              <span class="badge bg-primary">JavaScript</span>
+              <span class="badge bg-primary">Angular</span>
+              <span class="badge bg-primary">Java</span>
+              <span class="badge bg-primary">Node.js</span>
+              <span class="badge bg-primary">Full Stack Development</span>
+         </div>
+        </div>
+      </div>
+
+      <!-- Working Experience Section -->
+      <div class="col-md-6">
+        <div class="card p-4 h-100">
+          <h4>Working Experience</h4>
+          <p class="mb-1"><strong>Web Design &amp; Development Trainee</strong></p>
+          <p class="text-muted small mb-0">Zenith Solution Limited — Industrial Attachment Training</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Training Certification Section using Bootstrap Modal -->
+    <div class="mt-5">
+      <h3 class="mb-3">Training &amp; Certifications</h3>
+      <div class="card p-4">
+        <h5>Web Design &amp; Development Certification</h5>
+        <p class="text-muted">Issued by Zenith Solution Limited</p>
+        <button type="button" class="btn btn-primary w-auto align-self-start" data-bs-toggle="modal" data-bs-target="#certModal">
+          View Certificate Details
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap Modal -->
+  <div class="modal fade" id="certModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Certificate: Web Design &amp; Development</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Awarded To:</strong> Mst. Mehejabin Fariha Anu</p>
+          <p><strong>Organization:</strong> Zenith Solution Limited</p>
+          <p><strong>Topics Covered:</strong> HTML5, CSS3, Bootstrap 5, JavaScript.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <div class="mb-2">
+        <a href="index.html" class="text-white mx-2">Home</a>
+        <a href="about.html" class="text-white mx-2">About</a>
+        <a href="portfolio.html" class="text-white mx-2">Portfolio</a>
+        <a href="services.html" class="text-white mx-2">Services</a>
+        <a href="contact.html" class="text-white mx-2">Contact</a>
+      </div>
+      <p class="mb-1">Current Date &amp; Time: <span id="live-datetime" class="fw-bold text-warning"></span></p>
+      <p class="mb-0 small">&copy; 2026 Personal Portfolio. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
